@@ -1,0 +1,110 @@
+{
+  "created_at": "2026-12-07T21:43:29.758321",
+  "started_at": "2026-12-07T21:43:28.154013",
+  "finished_at": "2026-12-07T21:43:29.756905",
+  "duration_sec": 1.6029016971588135,
+  "experiment_name": "FCM-ANFIS 4 clusters, 5-fold StratifiedGroupKFold",
+  "config": {
+    "preprocess": {
+      "bandpass_low_hz": 0.5,
+      "bandpass_high_hz": 40.0,
+      "filter_order": 4,
+      "fs_hz": 128.0,
+      "window_seconds": 30.0,
+      "window_position": "end",
+      "channel": "ECG0"
+    },
+    "rpeak": {
+      "method": "pan_tompkins",
+      "min_rr_sec": 0.25,
+      "max_rr_sec": 2.5
+    },
+    "pwave": {
+      "wavelet": "db4",
+      "dwt_level": 5,
+      "p_search_pre_r_start_sec": 0.28,
+      "p_search_pre_r_end_sec": 0.06,
+      "min_p_samples": 4,
+      "amplitude_stat": "mean_abs"
+    },
+    "features": {
+      "features": [
+        "p_amplitude_mean",
+        "p_spectral_ratio_10_15",
+        "rr_kurtosis"
+      ],
+      "kurtosis_type": "fisher_excess",
+      "spectral_band_low_hz": 10.0,
+      "spectral_band_high_hz": 15.0,
+      "spectral_total_low_hz": 0.0,
+      "spectral_total_high_hz": 64.0,
+      "on_detection_failure": "exclude_sample"
+    },
+    "fcm": {
+      "n_clusters": 4,
+      "m": 2.0,
+      "tolerance": 1e-05,
+      "max_iter": 1000,
+      "seed": 42,
+      "cluster_candidates": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "run_cluster_selection": true
+    },
+    "anfis": {
+      "n_rules": 4,
+      "mf_type": "gaussian",
+      "tsk_order": 1,
+      "and_operator": "product",
+      "lse_lambda": 0.0001,
+      "max_epochs": 100,
+      "learning_rate": 0.01,
+      "target_low": 0.0,
+      "target_high": 1.0,
+      "loss": "mse",
+      "sigma_min": 0.05,
+      "firing_strength_eps": 1e-09,
+      "clip_output": false,
+      "classification_threshold": 0.5,
+      "seed": 42
+    },
+    "split": {
+      "strategy": "StratifiedGroupKFold",
+      "n_splits": 5,
+      "shuffle": true,
+      "seed": 42,
+      "group_by": "subject_id"
+    },
+    "dataset_dir": "paf-prediction-challenge-database-1.0.0",
+    "include_groups": [
+      "p"
+    ],
+    "exclude_continuation": true,
+    "exclude_test_records": true,
+    "exclude_control_records_from_main": true,
+    "run_baselines": true,
+    "baseline_models": [
+      "majority",
+      "logistic_regression"
+    ]
+  },
+  "versions": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "pywt": "1.8.0",
+    "wfdb": "6.1.0",
+    "streamlit": "1.68.0",
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "executable": "C:\\Users\\muhffikkri\\AppData\\Local\\Programs\\Python\\Python314\\python.exe"
+  },
+  "git_commit": "09245412f25a64f0ea1aee1c302e217918c719f7",
+  "notes": []
+}

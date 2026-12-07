@@ -1,0 +1,3 @@
+accuracy_mean,accuracy_std,accuracy_n_folds,precision_mean,precision_std,precision_n_folds,recall_sensitivity_mean,recall_sensitivity_std,recall_sensitivity_n_folds,specificity_mean,specificity_std,specificity_n_folds,f1_score_mean,f1_score_std,f1_score_n_folds,roc_auc_mean,roc_auc_std,roc_auc_n_folds,tn_sum,fp_sum,fn_sum,tp_sum,model
+0.58,0.13038404810405296,5,0.4976190476190476,0.29383306226618816,5,0.4800000000000001,0.363318042491699,5,0.68,0.1788854381999832,5,0.4692640692640692,0.3155959950131886,5,0.592,0.11454256850621082,5,17,8,13,12,logistic_regression
+0.5,0.0,5,0.5,0.0,5,1.0,0.0,5,0.0,0.0,5,0.6666666666666666,0.0,5,0.5,0.0,5,0,25,0,25,majority

@@ -31,11 +31,13 @@ jendela EKG 30 detik dari *PAF Prediction Challenge Database* (afpdb) menggunaka
 
 ## Struktur repositori
 
-Yang di-*version control* adalah kode, konfigurasi, dokumentasi, dan skrip. Dua direktori besar
-sengaja **tidak** di-commit (lihat `.gitignore`):
+Yang di-*version control* adalah kode, konfigurasi, dokumentasi, skrip, dan hasil run eksperimen.
+Dataset mentah sengaja **tidak** di-commit (lihat `.gitignore`):
 
 - `paf-prediction-challenge-database-1.0.0/` — dataset mentah afpdb; unduh/letakkan sendiri.
-- `results/` — keluaran run (CSV, model, gambar); dibuat ulang dengan menjalankan eksperimen.
+
+Hasil eksperimen disimpan di `results/` (termasuk run kanonik
+`results/20261207_214329_bab4_hasil/` yang menjadi sumber angka/gambar Bab 4).
 
 Rincian folder kode ada di [Struktur kode](#struktur-kode). Riwayat perubahan ada di
 [`CHANGELOG.md`](CHANGELOG.md).

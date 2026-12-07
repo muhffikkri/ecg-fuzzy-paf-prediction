@@ -1,0 +1,11 @@
+{
+  "fold": 0,
+  "fcm_n_clusters": 4,
+  "fcm_m": 2.0,
+  "fcm_seed": 42,
+  "fcm_n_iter": 42,
+  "fcm_converged": true,
+  "anfis_and": "product",
+  "anfis_lambda": 0.0001,
+  "anfis_epochs": 100
+}
