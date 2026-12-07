@@ -1,0 +1,23 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+
+# Dataset (not redistributed; download separately)
+paf-prediction-challenge-database-1.0.0/
+
+# Experiment output (run artifacts and figures are regenerated locally)
+results/
+
+# Local tooling
+.streamlit/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
