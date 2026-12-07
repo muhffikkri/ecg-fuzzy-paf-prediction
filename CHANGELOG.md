@@ -53,4 +53,4 @@ pada *PAF Prediction Challenge Database* (afpdb). Perangkat penelitian, bukan al
 - Nilai laporan (baseline, indeks klaster, lebar Gaussian, tanda koefisien, confusion matrix
   pooled) dihitung dari artefak run, bukan ditulis manual.
 
-[0.1.0]: https://example.invalid/ecg-fuzzy-paf-prediction/releases/tag/v0.1.0
+[0.1.0]: https://github.com/muhffikkri/ecg-fuzzy-paf-prediction/releases/tag/v0.1.0
