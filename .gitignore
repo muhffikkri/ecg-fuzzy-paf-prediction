@@ -13,9 +13,6 @@ venv/
 # Dataset (not redistributed; download separately)
 paf-prediction-challenge-database-1.0.0/
 
-# Experiment output (run artifacts and figures are regenerated locally)
-results/
-
 # Local tooling
 .streamlit/
 .ipynb_checkpoints/
